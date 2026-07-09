@@ -1,0 +1,14 @@
+# Project: NYC Airbnb Data Cleaning & Feature Engineering
+# Purpose: This project aims to clean NYC Airbnb rental data, perform 
+# exploratory analysis, and engineer features for predictive modeling.
+
+# Data Manipulation & Analysis
+pandas==2.2.0           # Essential for data loading, cleaning, and manipulation.
+numpy==1.26.0           # Used for numerical operations and efficient array handling.
+
+# Data Visualization
+matplotlib==3.8.0       # Base library for creating static plots and charts.
+seaborn==0.13.0         # High-level interface for statistical data visualization.
+
+# Machine Learning & Preprocessing
+scikit-learn==1.4.0     # Used for feature scaling, preprocessing, and model building.
